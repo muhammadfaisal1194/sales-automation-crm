@@ -2,9 +2,9 @@
   "name": "sales-crm-server",
   "version": "1.0.0",
   "scripts": {
-    "dev": "node init && ts-node-dev --respawn --transpile-only src/index.ts",
-    "build": "node init && tsc",
-    "start": "node init && node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
     "seed": "ts-node prisma/seed.ts",
     "prisma:migrate": "prisma migrate dev",
     "prisma:generate": "prisma generate"

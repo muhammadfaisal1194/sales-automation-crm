@@ -7,9 +7,9 @@
     "server"
   ],
   "scripts": {
-    "dev": "node init && concurrently \"npm run dev --workspace=server\" \"npm run dev:client\"",
-    "dev:client": "node init && wait-on tcp:localhost:3001 && npm run dev --workspace=client",
-    "build": "node init && npm run build --workspace=server && npm run build --workspace=client",
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev:client\"",
+    "dev:client": "wait-on tcp:localhost:3001 && npm run dev --workspace=client",
+    "build": "npm run build --workspace=server && npm run build --workspace=client",
     "seed": "npm run seed --workspace=server"
   },
   "devDependencies": {
